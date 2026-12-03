@@ -212,7 +212,11 @@ Code can be found on GitHub at~\href{https://github.com/crsellinger/NW-Data-Anal
 
 \section{Results}
 
-Summary of analysis and data validation.\ref{fig:Linear Regression model for DDM model}~\ref{fig: Linear Regression model for DCF}
+Line charts were selected to illustrate the projected growth of a company's equity value over time. These visualizations use dates along the x-axis and equity value along the y-axis, allowing historical trends and future projections to be presented in a clear and interpretable format. Line charts are particularly appropriate for this analysis because they effectively demonstrate changes in financial metrics over time and facilitate comparisons between actual and predicted values.
+
+Figure 3 presents the projected quarterly equity value of Verizon over the subsequent ten-year period. The predicted values demonstrate a gradual upward trend, with a slight curvature resulting from the weighted values incorporated into the decision tree model. The influence of these weighted values is more pronounced during the earlier periods before gradually diminishing as the projection extends further into the future. Overall, the model suggests a reasonable growth trajectory for the company's equity value over the projected period.
+
+Figure 4 illustrates the projected dividend payments over the next ten years~\ref{fig:Linear Regression model for DDM model}. According to the model, the anticipated dividend payment at the conclusion of the ten-year projection period is approximately \$0.72. This estimate may represent a conservative projection because the model accounts for dividend obligations associated with preferred shareholders. Common shareholders may receive variable dividend payments depending on the company's financial performance and available earnings. Consequently, this visualization provides an estimate of the potential funds available to common shareholders after accounting for the company's fixed dividend obligations to preferred shareholders
 
 \begin{figure}
     \centering
@@ -220,20 +224,27 @@ Summary of analysis and data validation.\ref{fig:Linear Regression model for DDM
     \caption{Future Dividend Predictions.}\label{fig:Linear Regression model for DDM model}
 \end{figure}
 
+Figure 5 shows the predicted future equity value using only the linear regression~\ref{fig: Linear Regression model for DCF}. The final implementation can be seen in Figure 3 using the ensemble, that is, the linear regression and decision tree weights.
+
 \begin{figure}
     \centering
     \includegraphics[width=0.8\textwidth]{images/figure4.png}
     \caption{Future Equity Value Predictions using only Linear Regressor.}\label{fig: Linear Regression model for DCF}
 \end{figure}
-\FloatBarrier{}
 
-The figures above show the outlook for the next 10 years using only the Linear Regression models.
+The results suggest that the Dividend Discount Model (DDM) provides a useful framework for estimating future dividend payments and determining a company's prospective equity value based on the DDM equation presented on page 7. The model demonstrates the potential to generate reasonable projections using historical dividend information. These findings indicate that the DDM may serve as a valuable analytical tool for investors evaluating Verizon as a potential investment. However, the projected values should be interpreted as estimates rather than guaranteed future outcomes, as actual performance will depend on changing market conditions and company-specific financial factors.
+
+The statistical results indicate that the DDM training model demonstrates a strong fit with the historical data. The model produced a mean squared error (MSE) of approximately zero, a model coefficient of approximately $3.57 \times 10^{-5}$, and an R-squared value of 0.983. These results suggest that the model effectively captures the relationship within the training dataset and provides a relatively accurate representation of historical dividend behavior.
+
+In comparison, the Discounted Cash Flow (DCF) model produced substantially larger MSE and coefficient values. This outcome is likely attributable to the limited availability of training data, which consisted of only four observations, as well as the considerable variation between individual data points. Despite these limitations, the DCF model achieved an R-squared value of 0.725, indicating that approximately 72.5% of the variation in the observed data is explained by the model. Considering the small sample size and variability of the dataset, this result suggests that the regression model provides a moderately reasonable fit.
+
+Overall, the statistical evidence indicates that the DDM model performed more consistently than the DCF model within the available dataset. However, the differences in sample size and data variability should be considered when comparing their predictive performance.
 
 \section{Limitations}
 
-Identify system issues and obstacles.
-Possible solutions to overcome limitations.
-Possibly any development obstacles that may have been encountered.
+One significant limitation encountered during this analysis involved inconsistencies in the structure and availability of financial data retrieved through web scraping. Not all publicly available stock data tables follow a standardized format. Certain companies may not report specific financial metrics required for calculating equity value, while other companies may present the same information under different labels or in different table positions.
+
+These inconsistencies created challenges when developing a generalized data extraction process capable of accommodating every potential stock. As a result, it was not possible to account for every variation in financial reporting through the existing code. This limitation highlights the importance of data standardization and validation when developing automated financial analysis models. Future improvements could include implementing more flexible data extraction methods, additional error-handling procedures, and standardized data preprocessing techniques to improve the system's compatibility with a broader range of publicly traded companies.
 
 \section{Conclusion}
 

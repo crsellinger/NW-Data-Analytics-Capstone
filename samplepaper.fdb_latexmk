@@ -1,17 +1,18 @@
 # Fdb version 4
-["bibtex samplepaper"] 1795389535.97906 "samplepaper.aux" "samplepaper.bbl" "samplepaper" 1795390422.55139 0
+["bibtex samplepaper"] 0 "samplepaper.aux" "samplepaper.bbl" "samplepaper" 1795979375.63911 -1
   "./mybibliography.bib" 1795373470 1376 d173ae7b7bdb5be8dc8cf9f0d59e4744 ""
   "./splncs04.bst" 1793559049 32146 ee21ae2a29028dc8ad842a97200982c7 ""
-  "samplepaper.aux" 1795390421 3614 1c3cde44986121729c1619761d23661d "pdflatex"
+  "samplepaper.aux" 1795979374 3614 9b5dde9f0e3e62eafd261ffcd08b49a8 "pdflatex"
   (generated)
   "samplepaper.bbl"
   "samplepaper.blg"
   (rewritten before read)
-["pdflatex"] 1795390420.90563 "c:/Users/caleb/Documents/School/CS44688/NW-Data-Analytics-Capstone/samplepaper.tex" "samplepaper.pdf" "samplepaper" 1795390422.55182 0
-  "c:/Users/caleb/Documents/School/CS44688/NW-Data-Analytics-Capstone/samplepaper.tex" 1795390420 28474 48e06d778e7eb74e2941511ff9fca770 ""
+["pdflatex"] 1795979373.94664 "c:/Users/caleb/Documents/School/CS44688/NW-Data-Analytics-Capstone/samplepaper.tex" "samplepaper.pdf" "samplepaper" 1795979375.63952 0
+  "c:/Users/caleb/Documents/School/CS44688/NW-Data-Analytics-Capstone/samplepaper.tex" 1795979373 33269 7881a7feaf61433db13d60064bd9c3ac ""
   "c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1792879002 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "c:/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1792879211 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcrm0900.tfm" 1792879124 1536 c4f439db76ef96a9c53bc437f35ffe20 ""
+  "c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcrm1000.tfm" 1792879124 1536 e07581a4bb3136ece9eeb4c3ffab8233 ""
   "c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1792878852 1004 54797486969f23fa377b128694d548df ""
   "c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex9.tfm" 1792878852 996 a18840b13b499c08ac2de96a99eda4bc ""
   "c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm" 1792879001 1328 c834bbb027764024c09d3d2bf908b5f0 ""
@@ -42,6 +43,7 @@
   "c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb" 1792878852 31099 342ef5a582aacbd3346f3cf4579679fa ""
   "c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt9.pfb" 1792878852 29078 718ea4567ceff944262b0f5b0800e1d9 ""
   "c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb" 1792879003 149037 59d73c34fca02636f548728608edd111 ""
+  "c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb" 1792879003 138258 6525c253f16cededa14c7fd0da7f67b2 ""
   "c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii" 1792879571 71627 94eb9990bed73c364d7f53f960cc8c5b ""
   "c:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty" 1792878940 40635 c40361e206be584d448876bba8a64a3b ""
   "c:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty" 1792878942 33961 6b5c75130e435b2bfdb9f480a09a39f9 ""
@@ -99,10 +101,10 @@
   "images/figure4.png" 1795377940 35394 972027e6f598ea1932ec59a111e2a8cf ""
   "images/figure5.png" 1795389108 40948 7ba26121dd72021c0b7153c76265d461 ""
   "llncs.cls" 1793559072 42249 b08ec23e994470d7d8fc268d245cf555 ""
-  "samplepaper.aux" 1795390421 3614 1c3cde44986121729c1619761d23661d "pdflatex"
-  "samplepaper.bbl" 1795389536 876 1d1389c037855e002976fa29c99efdc6 "bibtex samplepaper"
-  "samplepaper.out" 1795390421 402 41f64f7267cbb9e72b063e9e000bf490 "pdflatex"
-  "samplepaper.tex" 1795390420 28474 48e06d778e7eb74e2941511ff9fca770 ""
+  "samplepaper.aux" 1795979374 3614 9b5dde9f0e3e62eafd261ffcd08b49a8 "pdflatex"
+  "samplepaper.bbl" 1795979311 876 1d1389c037855e002976fa29c99efdc6 "bibtex samplepaper"
+  "samplepaper.out" 1795979374 402 41f64f7267cbb9e72b063e9e000bf490 "pdflatex"
+  "samplepaper.tex" 1795979373 33269 7881a7feaf61433db13d60064bd9c3ac ""
   (generated)
   "samplepaper.aux"
   "samplepaper.log"
