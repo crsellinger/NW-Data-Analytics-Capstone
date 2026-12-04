@@ -1,51 +1,78 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.24)  29 NOV 2026 13:09
-entering extended mode
- restricted \write18 enabled.
- file:line:error style messages enabled.
- %&-line parsing enabled.
-**c:/Users/caleb/Documents/School/CS44688/NW-Data-Analytics-Capstone/samplepaper.tex
-(c:/Users/caleb/Documents/School/CS44688/NW-Data-Analytics-Capstone/samplepaper.tex
-LaTeX2e <2026-06-01>
-L3 programming layer <2026-09-09>
-(./llncs.cls
+This is LuaTeX, Version 1.24.0 (MiKTeX 25.12) (format=dvilualatex 2026.12.3)  3 DEC 2026 12:48
+ restricted system commands enabled.
+**c:/Users/csellinger/Documents/Work/NW-Data-Analytics-Capstone/samplepaper.tex
+
+(c:/Users/csellinger/Documents/Work/NW-Data-Analytics-Capstone/samplepaper.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+Lua module: luaotfload 2024-12-03 v3.29 Lua based OpenType font support
+Lua module: lualibs 2023-07-13 v2.76 ConTeXt Lua standard libraries.
+Lua module: lualibs-extended 2023-07-13 v2.76 ConTeXt Lua libraries -- extended 
+collection.
+luaotfload | conf : Root cache directory is "C:/Users/csellinger/AppData/Local/M
+iKTeX/luatex-cache/generic/names".
+luaotfload | init : Loading fontloader "fontloader-2023-12-28.lua" from kpse-res
+olved path "C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/luatex/luaotfl
+oad/fontloader-2023-12-28.lua".
+Lua-only attribute luaotfload@noligature = 1
+luaotfload | init : Context OpenType loader version 3.134
+Inserting `luaotfload.node_processor' in `pre_linebreak_filter'.
+Inserting `luaotfload.node_processor' in `hpack_filter'.
+Inserting `luaotfload.glyph_stream' in `glyph_stream_provider'.
+Inserting `luaotfload.define_font' in `define_font'.
+Lua-only attribute luaotfload_color_attribute = 2
+luaotfload | conf : Root cache directory is "C:/Users/csellinger/AppData/Local/M
+iKTeX/luatex-cache/generic/names".
+Lua-only attribute luaotfload.letterspace_done = 3
+Inserting `luaotfload.aux.set_sscale_dimens' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.set_font_index' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.patch_cambria_domh' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.fixup_fontdata' in `luaotfload.patch_font_unsafe'.
+Inserting `luaotfload.aux.set_capheight' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.set_xheight' in `luaotfload.patch_font'.
+Inserting `luaotfload.rewrite_fontname' in `luaotfload.patch_font'.
+Inserting `tracingstacklevels' in `input_level_string'. (./llncs.cls
 Document Class: llncs 2018/03/10 v2.20 
  LaTeX document class for Lecture Notes in Computer Science
-(c:/texlive/2026/texmf-dist/tex/latex/base/article.cls
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/base/article.cls
 Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
-(c:/texlive/2026/texmf-dist/tex/latex/base/size10.clo
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/base/size10.clo
 File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
-)
-\c@part=\count276
-\c@section=\count277
-\c@subsection=\count278
-\c@subsubsection=\count279
-\c@paragraph=\count280
-\c@subparagraph=\count281
-\c@figure=\count282
-\c@table=\count283
+luaotfload | db : Font names database not found, generating new one.
+luaotfload | db : This can take several minutes; please be patient.
+Inserting `luaotfload.dvi' in `pre_shipout_filter'.)
+\c@part=\count273
+\c@section=\count274
+\c@subsection=\count275
+\c@subsubsection=\count276
+\c@paragraph=\count277
+\c@subparagraph=\count278
+\c@figure=\count279
+\c@table=\count280
 \abovecaptionskip=\skip49
 \belowcaptionskip=\skip50
-\bibindent=\dimen150
-) (c:/texlive/2026/texmf-dist/tex/latex/tools/multicol.sty
+\bibindent=\dimen147
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/tools/multicol.sty
 Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
-\c@tracingmulticols=\count284
+\c@tracingmulticols=\count281
 \mult@box=\box53
-\multicol@leftmargin=\dimen151
-\c@unbalance=\count285
-\c@collectmore=\count286
-\doublecol@number=\count287
-\multicoltolerance=\count288
-\multicolpretolerance=\count289
-\full@width=\dimen152
-\page@free=\dimen153
-\premulticols=\dimen154
-\postmulticols=\dimen155
+\multicol@leftmargin=\dimen148
+\c@unbalance=\count282
+\c@collectmore=\count283
+\doublecol@number=\count284
+\multicoltolerance=\count285
+\multicolpretolerance=\count286
+\full@width=\dimen149
+\page@free=\dimen150
+\premulticols=\dimen151
+\postmulticols=\dimen152
 \multicolsep=\skip51
 \multicolbaselineskip=\skip52
 \partial@page=\box54
 \last@line=\box55
 \mc@boxedresult=\box56
-\maxbalancingoverflow=\dimen156
+\maxbalancingoverflow=\dimen153
 \mult@rightbox=\box57
 \mult@grightbox=\box58
 \mult@firstbox=\box59
@@ -86,24 +113,22 @@ Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
 \@tempa=\box94
 \@tempa=\box95
 \@tempa=\box96
-\c@minrows=\count290
-\c@columnbadness=\count291
-\c@finalcolumnbadness=\count292
-\last@try=\dimen157
-\multicolovershoot=\dimen158
-\multicolundershoot=\dimen159
+\c@minrows=\count287
+\c@columnbadness=\count288
+\c@finalcolumnbadness=\count289
+\last@try=\dimen154
+\multicolovershoot=\dimen155
+\multicolundershoot=\dimen156
 \mult@nat@firstbox=\box97
 \colbreak@box=\box98
-\mc@col@check@num=\count293
-\g__mc_curr_col_int=\count294
-) (c:/texlive/2026/texmf-dist/tex/latex/aliascnt/aliascnt.sty
-Package: aliascnt 2026-03-08 v1.7 Alias counters (HO)
-
-
-Package aliascnt Warning: The package is obsolete. Check the documentation. on input line 62.
-
+\mc@col@check@num=\count290
+\g__mc_curr_col_int=\count291
 )
-\c@chapter=\count295
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/oberdiek/aliascnt.
+sty
+Package: aliascnt 2018/09/07 v1.5 Alias counters (HO)
+)
+\c@chapter=\count292
 LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 362.
 LaTeX Font Info:    Redeclaring math symbol \Delta on input line 363.
 LaTeX Font Info:    Redeclaring math symbol \Theta on input line 364.
@@ -115,135 +140,160 @@ LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 369.
 LaTeX Font Info:    Redeclaring math symbol \Phi on input line 370.
 LaTeX Font Info:    Redeclaring math symbol \Psi on input line 371.
 LaTeX Font Info:    Redeclaring math symbol \Omega on input line 372.
-\tocchpnum=\dimen160
-\tocsecnum=\dimen161
-\tocsectotal=\dimen162
-\tocsubsecnum=\dimen163
-\tocsubsectotal=\dimen164
-\tocsubsubsecnum=\dimen165
-\tocsubsubsectotal=\dimen166
-\tocparanum=\dimen167
-\tocparatotal=\dimen168
-\tocsubparanum=\dimen169
-\@tempcntc=\count296
-\fnindent=\dimen170
-\c@@inst=\count297
-\c@@auth=\count298
-\c@auco=\count299
-\instindent=\dimen171
+\tocchpnum=\dimen157
+\tocsecnum=\dimen158
+\tocsectotal=\dimen159
+\tocsubsecnum=\dimen160
+\tocsubsectotal=\dimen161
+\tocsubsubsecnum=\dimen162
+\tocsubsubsectotal=\dimen163
+\tocparanum=\dimen164
+\tocparatotal=\dimen165
+\tocsubparanum=\dimen166
+\@tempcntc=\count293
+\fnindent=\dimen167
+\c@@inst=\count294
+\c@@auth=\count295
+\c@auco=\count296
+\instindent=\dimen168
 \authrun=\box99
 \authorrunning=\toks17
 \tocauthor=\toks18
 \titrun=\box100
 \titlerunning=\toks19
 \toctitle=\toks20
-\c@theorem=\count300
-\c@case=\count301
-\c@conjecture=\count302
-\c@corollary=\count303
-\c@definition=\count304
-\c@example=\count305
-\c@exercise=\count306
-\c@lemma=\count307
-\c@note=\count308
-\c@problem=\count309
-\c@property=\count310
-\c@proposition=\count311
-\c@question=\count312
-\c@solution=\count313
-\c@remark=\count314
-\headlineindent=\dimen172
-) (c:/texlive/2026/texmf-dist/tex/latex/placeins/placeins.sty
+\c@theorem=\count297
+\c@case=\count298
+\c@conjecture=\count299
+\c@corollary=\count300
+\c@definition=\count301
+\c@example=\count302
+\c@exercise=\count303
+\c@lemma=\count304
+\c@note=\count305
+\c@problem=\count306
+\c@property=\count307
+\c@proposition=\count308
+\c@question=\count309
+\c@solution=\count310
+\c@remark=\count311
+\headlineindent=\dimen169
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/placeins/placeins.
+sty
 Package: placeins 2005/04/18  v 2.2
-) (c:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
-Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
- (c:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
-Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/graphics/graphicx.
+sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/graphics/keyval.st
+y
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
 \KV@toks@=\toks21
-) (c:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
-Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
- (c:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/graphics/graphics.
+sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/graphics/trig.sty
 Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
-) (c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/graphics-cfg/graph
+ics.cfg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
-Package graphics Info: Driver file: pdftex.def on input line 106.
- (c:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
-File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+Package graphics Info: Driver file: dvips.def on input line 106.
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/graphics-def/dvips
+.def
+File: dvips.def 2025/01/21 v3.2a Graphics/color driver for dvips
 ))
-\Gin@req@height=\dimen173
-\Gin@req@width=\dimen174
-) (c:/texlive/2026/texmf-dist/tex/latex/tools/longtable.sty
-Package: longtable 2026-01-28 v4.27 Multi-page Table package (DPC)
+\Gin@req@height=\dimen170
+\Gin@req@width=\dimen171
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/tools/longtable.st
+y
+Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
 \LTleft=\skip53
 \LTright=\skip54
 \LTpre=\skip55
 \LTpost=\skip56
-\LTchunksize=\count315
-\LTcapwidth=\dimen175
+\LTchunksize=\count312
+\LTcapwidth=\dimen172
 \LT@head=\box101
 \LT@firsthead=\box102
 \LT@foot=\box103
 \LT@lastfoot=\box104
 \LT@gbox=\box105
-\LT@cols=\count316
-\LT@rows=\count317
-\c@LT@tables=\count318
-\c@LT@chunks=\count319
+\LT@cols=\count313
+\LT@rows=\count314
+\c@LT@tables=\count315
+\c@LT@chunks=\count316
 \LT@p@ftn=\toks22
-) (c:/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/booktabs/booktabs.
+sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
-\heavyrulewidth=\dimen176
-\lightrulewidth=\dimen177
-\cmidrulewidth=\dimen178
-\belowrulesep=\dimen179
-\belowbottomsep=\dimen180
-\aboverulesep=\dimen181
-\abovetopsep=\dimen182
-\cmidrulesep=\dimen183
-\cmidrulekern=\dimen184
-\defaultaddspace=\dimen185
-\@cmidla=\count320
-\@cmidlb=\count321
-\@aboverulesep=\dimen186
-\@belowrulesep=\dimen187
-\@thisruleclass=\count322
-\@lastruleclass=\count323
-\@thisrulewidth=\dimen188
-) (c:/texlive/2026/texmf-dist/tex/latex/tools/array.sty
-Package: array 2026/02/24 v2.7b Tabular extension package (FMi)
-\col@sep=\dimen189
+\heavyrulewidth=\dimen173
+\lightrulewidth=\dimen174
+\cmidrulewidth=\dimen175
+\belowrulesep=\dimen176
+\belowbottomsep=\dimen177
+\aboverulesep=\dimen178
+\abovetopsep=\dimen179
+\cmidrulesep=\dimen180
+\cmidrulekern=\dimen181
+\defaultaddspace=\dimen182
+\@cmidla=\count317
+\@cmidlb=\count318
+\@aboverulesep=\dimen183
+\@belowrulesep=\dimen184
+\@thisruleclass=\count319
+\@lastruleclass=\count320
+\@thisrulewidth=\dimen185
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/tools/array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen186
 \ar@mcellbox=\box106
-\extrarowheight=\dimen190
+\extrarowheight=\dimen187
 \NC@list=\toks23
 \extratabsurround=\skip57
 \backup@length=\skip58
 \ar@cellbox=\box107
-) (c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
-Package: amsmath 2026/05/19 v2.18d AMS math features
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/amsmath/amsmath.st
+y
+Package: amsmath 2025/07/09 v2.17z AMS math features
 \@mathmargin=\skip59
 
 For additional information on amsmath, use the `?' option.
-(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/amsmath/amstext.st
+y
 Package: amstext 2024/11/17 v2.01 AMS text
- (c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/amsmath/amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
 \@emptytoks=\toks24
-\ex@=\dimen191
-)) (c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty
+\ex@=\dimen188
+))
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/amsmath/amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
-\pmbraise@=\dimen192
-) (c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty
+\pmbraise@=\dimen189
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/amsmath/amsopn.sty
 Package: amsopn 2022/04/08 v2.04 operator names
 )
-\inf@bad=\count324
-LaTeX Info: Redefining \frac on input line 233.
-\uproot@=\count325
-\leftroot@=\count326
+\inf@bad=\count321
+LaTeX Info: Redefining \frac on input line 235.
+\uproot@=\count322
+\leftroot@=\count323
 LaTeX Info: Redefining \overline on input line 398.
 LaTeX Info: Redefining \colon on input line 409.
-\classnum@=\count327
-\DOTSCASE@=\count328
+\classnum@=\count324
+\DOTSCASE@=\count325
 LaTeX Info: Redefining \ldots on input line 495.
 LaTeX Info: Redefining \dots on input line 498.
 LaTeX Info: Redefining \cdots on input line 619.
@@ -253,141 +303,201 @@ LaTeX Info: Redefining \big on input line 721.
 LaTeX Info: Redefining \Big on input line 722.
 LaTeX Info: Redefining \bigg on input line 723.
 LaTeX Info: Redefining \Bigg on input line 724.
-\big@size=\dimen193
+\big@size=\dimen190
 LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
 LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
-\macc@depth=\count329
+\macc@depth=\count326
 LaTeX Info: Redefining \bmod on input line 904.
 LaTeX Info: Redefining \pmod on input line 909.
 LaTeX Info: Redefining \smash on input line 939.
 LaTeX Info: Redefining \relbar on input line 969.
 LaTeX Info: Redefining \Relbar on input line 970.
-\c@MaxMatrixCols=\count330
+\c@MaxMatrixCols=\count327
 \dotsspace@=\muskip17
-\c@parentequation=\count331
-\dspbrk@lvl=\count332
+\c@parentequation=\count328
+\dspbrk@lvl=\count329
 \tag@help=\toks25
-\row@=\count333
-\column@=\count334
-\maxfields@=\count335
+\row@=\count330
+\column@=\count331
+\maxfields@=\count332
 \andhelp@=\toks26
-\eqnshift@=\dimen194
-\alignsep@=\dimen195
-\tagshift@=\dimen196
-\tagwidth@=\dimen197
-\totwidth@=\dimen198
-\lineht@=\dimen199
+\eqnshift@=\dimen191
+\alignsep@=\dimen192
+\tagshift@=\dimen193
+\tagwidth@=\dimen194
+\totwidth@=\dimen195
+\lineht@=\dimen196
 \@envbody=\toks27
 \multlinegap=\skip60
 \multlinetaggap=\skip61
 \mathdisplay@stack=\toks28
-LaTeX Info: Redefining \[ on input line 2965.
-LaTeX Info: Redefining \] on input line 2966.
-) (c:/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
-Package: hyperref 2026-10-09 v7.01s Hypertext links for LaTeX
- (c:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/hyperref.
+sty
+Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/generic/iftex/iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
-) (c:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/kvsetkeys/kvsetkey
+s.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
-) (c:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/generic/kvdefinekeys/kvd
+efinekeys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
-) (c:/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/generic/pdfescape/pdfesc
+ape.sty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
- (c:/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/generic/ltxcmds/ltxcmds.
+sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
-) (c:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
-Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
- (c:/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/generic/pdftexcmds/pdfte
+xcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/generic/infwarerr/infwar
+err.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
 Package pdftexcmds Info: \pdf@primitive is available.
 Package pdftexcmds Info: \pdf@ifprimitive is available.
-Package pdftexcmds Info: \pdfdraftmode found.
-)) (c:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty
-Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
-) (c:/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
-Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
- (c:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty
-Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
-) (c:/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
-Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
- (c:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty
-Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+Package pdftexcmds Info: \pdfdraftmode is ignored in DVI mode.
+\pdftexcmds@toks=\toks29
 ))
-\c@section@level=\count336
-) (c:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty
-Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
-\etb@tempcnta=\count337
-) (c:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty
-Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/hycolor/hycolor.st
+y
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
 )
-\@linkdim=\dimen256
-\Hy@linkcounter=\count338
-\Hy@pagecounter=\count339
- (c:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def
-File: pd1enc.def 2026-10-09 v7.01s Hyperref: PDFDocEncoding definition (HO)
-Now handling font encoding PD1 ...
-... no UTF-8 mapping file for font encoding PD1
-) (c:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/nameref.s
+ty
+Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/refcount/refcount.
+sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/generic/gettitlestring/g
+ettitlestring.sty
+Package: gettitlestring 2026/10/27 v1.6a Cleanup title references (HO)
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/kvoptions/kvoption
+s.sty
+Package: kvoptions 2026-10-27 v3.17 Key value format for package options (HO)
+))
+\c@section@level=\count333
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/etoolbox/etoolbox.
+sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count334
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/generic/stringenc/string
+enc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen197
+\Hy@linkcounter=\count335
+\Hy@pagecounter=\count336
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/pd1enc.de
+f
+File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
+)
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/generic/intcalc/intcalc.
+sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
-\Hy@SavedSpaceFactor=\count340
- (c:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def
-File: puenc.def 2026-10-09 v7.01s Hyperref: PDF Unicode definition (HO)
-Now handling font encoding PU ...
-... no UTF-8 mapping file for font encoding PU
+\Hy@SavedSpaceFactor=\count337
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/puenc.def
+File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
 )
-Package hyperref Info: Hyper figures OFF on input line 4199.
-Package hyperref Info: Link nesting OFF on input line 4204.
-Package hyperref Info: Hyper index ON on input line 4207.
-Package hyperref Info: Plain pages OFF on input line 4214.
-Package hyperref Info: Backreferencing OFF on input line 4219.
+Package hyperref Info: Hyper figures OFF on input line 4195.
+Package hyperref Info: Link nesting OFF on input line 4200.
+Package hyperref Info: Hyper index ON on input line 4203.
+Package hyperref Info: Plain pages OFF on input line 4210.
+Package hyperref Info: Backreferencing OFF on input line 4215.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
-Package hyperref Info: Bookmarks ON on input line 4466.
-\c@Hy@tempcnt=\count341
- (c:/texlive/2026/texmf-dist/tex/latex/url/url.sty
+Package hyperref Info: Bookmarks ON on input line 4462.
+\c@Hy@tempcnt=\count338
+ (C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty
 \Urlmuskip=\muskip18
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
-LaTeX Info: Redefining \url on input line 4805.
-\XeTeXLinkMargin=\dimen257
- (c:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+LaTeX Info: Redefining \url on input line 4801.
+\XeTeXLinkMargin=\dimen198
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/generic/bitset/bitset.st
+y
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
- (c:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
-Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
-))
-\Fld@menulength=\count342
-\Field@Width=\dimen258
-\Fld@charsize=\dimen259
-Package hyperref Info: Hyper figures OFF on input line 6091.
-Package hyperref Info: Link nesting OFF on input line 6096.
-Package hyperref Info: Hyper index ON on input line 6099.
-Package hyperref Info: backreferencing OFF on input line 6106.
-Package hyperref Info: Link coloring OFF on input line 6111.
-Package hyperref Info: Link coloring with OCG OFF on input line 6116.
-Package hyperref Info: PDF/A mode OFF on input line 6121.
-\Hy@abspage=\count343
-\c@Item=\count344
-\c@Hfootnote=\count345
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/generic/bigintcalc/bigin
+tcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
 )
-Package hyperref Info: Driver (autodetected): hpdftex.
- (c:/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
-File: hpdftex.def 2026-10-09 v7.01s Hyperref driver for pdfTeX
-\Fld@listcount=\count346
-\c@bookmark@seq@number=\count347
- (c:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+))
+\Fld@menulength=\count339
+\Field@Width=\dimen199
+\Fld@charsize=\dimen256
+Package hyperref Info: Hyper figures OFF on input line 6078.
+Package hyperref Info: Link nesting OFF on input line 6083.
+Package hyperref Info: Hyper index ON on input line 6086.
+Package hyperref Info: backreferencing OFF on input line 6093.
+Package hyperref Info: Link coloring OFF on input line 6098.
+Package hyperref Info: Link coloring with OCG OFF on input line 6103.
+Package hyperref Info: PDF/A mode OFF on input line 6108.
+\Hy@abspage=\count340
+\c@Item=\count341
+\c@Hfootnote=\count342
+)
+Package hyperref Info: Driver (default): hdvips.
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/hdvips.de
+f
+File: hdvips.def 2025-07-12 v7.01o Hyperref driver for dvips
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/pdfmark.d
+ef
+File: pdfmark.def 2025-07-12 v7.01o Hyperref definitions for pdfmark specials
+\pdf@docset=\toks30
+\pdf@box=\box110
+\pdf@toks=\toks31
+\pdf@defaulttoks=\toks32
+\HyField@AnnotCount=\count343
+\Fld@listcount=\count344
+\c@bookmark@seq@number=\count345
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/rerunfilecheck/rer
+unfilecheck.sty
 Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
- (c:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/generic/uniquecounter/un
+iquecounter.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
-Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
 )
 \Hy@SectionHShift=\skip62
-) (c:/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
-File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count348
+))
+(C:/Users/csellinger/AppData/Local/Programs/MiKTeX/tex/latex/l3backend/l3backen
+d-dvips.def
+File: l3backend-dvips.def 2025-10-09 L3 backend support: dvips
+\l__pdfannot_backend_content_box=\box111
+\l__pdfannot_backend_model_box=\box112
+\g__pdfannot_backend_int=\count346
+\g__pdfannot_backend_link_int=\count347
+\g__pdfannot_backend_link_sf_int=\count348
 ) (./samplepaper.aux)
-\openout1 = `samplepaper.aux'.
+\openout1 = samplepaper.aux
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 32.
 LaTeX Font Info:    ... okay on input line 32.
@@ -399,6 +509,8 @@ LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 32.
 LaTeX Font Info:    ... okay on input line 32.
 LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 32.
 LaTeX Font Info:    ... okay on input line 32.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 32.
+LaTeX Font Info:    ... okay on input line 32.
 LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 32.
 LaTeX Font Info:    ... okay on input line 32.
 LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 32.
@@ -407,82 +519,40 @@ LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 32.
 LaTeX Font Info:    ... okay on input line 32.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 32.
 LaTeX Font Info:    ... okay on input line 32.
- (c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
-[Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count349
-\scratchdimen=\dimen260
-\scratchbox=\box110
-\nofMPsegments=\count350
-\nofMParguments=\count351
-\everyMPshowfont=\toks29
-\MPscratchCnt=\count352
-\MPscratchDim=\dimen261
-\MPnumerator=\count353
-\makeMPintoPDFobject=\count354
-\everyMPtoPDFconversion=\toks30
-) (c:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
-Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
-Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
- (c:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
-File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
-))
 Package hyperref Info: Link coloring OFF on input line 32.
  (./samplepaper.out) (./samplepaper.out)
 \@outlinefile=\write3
-\openout3 = `samplepaper.out'.
 
- [1
+\openout3 = samplepaper.out
 
-{c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}] [2] [3] [4]
-<images/figure1.png, id=54, 422.7795pt x 308.5929pt>
-File: images/figure1.png Graphic file (type png)
-<use images/figure1.png>
-Package pdftex.def Info: images/figure1.png  used on input line 144.
-(pdftex.def)             Requested size: 277.69987pt x 202.70663pt.
- [5] [6 <./images/figure1.png>] [7]
-<images/figure5.png, id=88, 422.7795pt x 308.5929pt>
-File: images/figure5.png Graphic file (type png)
-<use images/figure5.png>
-Package pdftex.def Info: images/figure5.png  used on input line 195.
-(pdftex.def)             Requested size: 277.69987pt x 202.70663pt.
-<images/figure2.png, id=90, 496.4949pt x 308.5929pt>
-File: images/figure2.png Graphic file (type png)
-<use images/figure2.png>
-Package pdftex.def Info: images/figure2.png  used on input line 204.
-(pdftex.def)             Requested size: 277.69987pt x 172.60835pt.
- [8 <./images/figure5.png>]
-<images/figure3.png, id=102, 422.7795pt x 308.5929pt>
-File: images/figure3.png Graphic file (type png)
-<use images/figure3.png>
-Package pdftex.def Info: images/figure3.png  used on input line 223.
-(pdftex.def)             Requested size: 277.69987pt x 202.70663pt.
- [9 <./images/figure2.png>]
-<images/figure4.png, id=113, 480.5955pt x 308.5929pt>
-File: images/figure4.png Graphic file (type png)
-<use images/figure4.png>
-Package pdftex.def Info: images/figure4.png  used on input line 231.
-(pdftex.def)             Requested size: 277.69987pt x 178.31064pt.
- [10 <./images/figure3.png>] [11 <./images/figure4.png>] [12] (./samplepaper.bbl) [13] (./samplepaper.aux)
- ***********
-LaTeX2e <2026-06-01>
-L3 programming layer <2026-09-09>
- ***********
-Package rerunfilecheck Info: File `samplepaper.out' has not changed.
-(rerunfilecheck)             Checksum: 41F64F7267CBB9E72B063E9E000BF490;402.
- ) 
-Here is how much of TeX's memory you used:
- 10010 strings out of 467050
- 153454 string characters out of 5410543
- 593370 words of memory out of 5000000
- 39236 multiletter control sequences out of 15000+600000
- 634670 words of font info for 62 fonts, out of 8000000 for 9000
- 1141 hyphenation exceptions out of 8191
- 74i,9n,79p,1952b,555s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt9.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb>
-Output written on samplepaper.pdf (13 pages, 351917 bytes).
-PDF statistics:
- 223 PDF objects out of 1000 (max. 8388607)
- 160 compressed objects within 2 object streams
- 44 named destinations out of 1000 (max. 500000)
- 34 words of extra memory for PDF output out of 10000 (max. 10000000)
 
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+[1
+
+] [2] [3] [4]
+Inserting `8 bit input' in `process_input_buffer'.
+
+! LaTeX Error: Cannot determine size of graphic in images/figure1.png (no Bound
+ingBox).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.144 ...[width=0.8\textwidth]{images/figure1.png}
+                                                  
+
+Here is how much of LuaTeX's memory you used:
+ 9709 strings out of 476076
+ 100000,662416 words of node,token memory allocated
+ 33139 words of node memory still in use:
+   62 hlist, 1 vlist, 3 rule, 372 disc, 6 local_par, 3 dir, 552 glue, 196 kern, 
+22 penalty, 3265 glyph, 37 attribute, 75 glue_spec, 37 attribute_list, 3 temp, 6
+ if_stack, 1 write, 9 special nodes
+   avail lists: 2:205,3:233,4:30,5:241,6:37,7:4181,8:2,9:331,10:21,11:338
+ 32005 multiletter control sequences out of 65536+600000
+ 54 fonts using 4445799 bytes
+ 72i,10n,75p,1947b,428s stack positions out of 10000i,1000n,20000p,200000b,200000s
+!  ==> Fatal error occurred, bad output DVI file produced!
+Output written on samplepaper.dvi (4 pages, 27360 bytes).
