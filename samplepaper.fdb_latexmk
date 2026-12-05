@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex samplepaper"] 0 "samplepaper.aux" "samplepaper.bbl" "samplepaper" 1796439415.44713 -1
+["bibtex samplepaper"] 1796439723.03633 "samplepaper.aux" "samplepaper.bbl" "samplepaper" 1796439725.13121 0
   "./mybibliography.bib" 1795373470 1376 d173ae7b7bdb5be8dc8cf9f0d59e4744 ""
   "./splncs04.bst" 1793559049 32146 ee21ae2a29028dc8ad842a97200982c7 ""
-  "samplepaper.aux" 1796439414 3613 84c03f7505cb53b161c37bba9aa94be8 "pdflatex"
+  "samplepaper.aux" 1796439724 3626 0d973dfc15ff4367a846468614118104 "pdflatex"
   (generated)
   "samplepaper.bbl"
   "samplepaper.blg"
   (rewritten before read)
-["pdflatex"] 1796439413.79221 "c:/Users/caleb/Documents/School/CS44688/NW-Data-Analytics-Capstone/samplepaper.tex" "samplepaper.pdf" "samplepaper" 1796439415.44763 0
-  "c:/Users/caleb/Documents/School/CS44688/NW-Data-Analytics-Capstone/samplepaper.tex" 1796439413 32682 a36b8fd0f91707cabbf0c58cebccb9ac ""
+["pdflatex"] 1796439723.4155 "c:/Users/caleb/Documents/School/CS44688/NW-Data-Analytics-Capstone/samplepaper.tex" "samplepaper.pdf" "samplepaper" 1796439725.1317 0
+  "c:/Users/caleb/Documents/School/CS44688/NW-Data-Analytics-Capstone/samplepaper.tex" 1796439720 32695 184955061b102bdd5cd526d39e710d50 ""
   "c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1792879002 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "c:/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1792879211 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcrm0900.tfm" 1792879124 1536 c4f439db76ef96a9c53bc437f35ffe20 ""
@@ -105,10 +105,10 @@
   "images/figure4.png" 1795377940 35394 972027e6f598ea1932ec59a111e2a8cf ""
   "images/figure5.png" 1795389108 40948 7ba26121dd72021c0b7153c76265d461 ""
   "llncs.cls" 1793559072 42249 b08ec23e994470d7d8fc268d245cf555 ""
-  "samplepaper.aux" 1796439414 3613 84c03f7505cb53b161c37bba9aa94be8 "pdflatex"
-  "samplepaper.bbl" 1796438885 876 1d1389c037855e002976fa29c99efdc6 "bibtex samplepaper"
-  "samplepaper.out" 1796439414 397 ae64a74a041b723939811783e7d1f0d2 "pdflatex"
-  "samplepaper.tex" 1796439413 32682 a36b8fd0f91707cabbf0c58cebccb9ac ""
+  "samplepaper.aux" 1796439724 3626 0d973dfc15ff4367a846468614118104 "pdflatex"
+  "samplepaper.bbl" 1796439723 876 1d1389c037855e002976fa29c99efdc6 "bibtex samplepaper"
+  "samplepaper.out" 1796439724 397 ae64a74a041b723939811783e7d1f0d2 "pdflatex"
+  "samplepaper.tex" 1796439720 32695 184955061b102bdd5cd526d39e710d50 ""
   (generated)
   "samplepaper.aux"
   "samplepaper.log"
