@@ -1,17 +1,10 @@
-% This is samplepaper.tex, a sample chapter demonstrating the
-% LLNCS macro package for Springer Computer Science proceedings;
-% Version 2.20 of 2017/10/04
-%
+
 \documentclass[runningheads]{llncs}
 %
 \usepackage{placeins}
 \usepackage{graphicx}
 % Used for displaying a sample figure. If possible, figure files should
 % be included in EPS format.
-%
-% If you use the hyperref package, please uncomment the following line
-% to display URLs in blue roman font according to Springer's eBook style:
-% \renewcommand\UrlFont{\color{blue}\rmfamily}
 
 \usepackage{longtable}
 \usepackage{booktabs}
@@ -21,7 +14,8 @@
 \usepackage{amsmath}
 % Used for mathematical equations in the "Data Cleaning" section.
 
-\usepackage{hyperref}
+\usepackage[colorlinks=true, urlcolor=blue, citecolor=black, linkcolor=black]{hyperref}
+\renewcommand\UrlFont{\rmfamily}
 % Used for hyperlinks
 
 % Allow pages to end naturally instead of stretching vertical whitespace
@@ -31,7 +25,8 @@
 
 \begin{document}
 %
-\title{Anaylizing Historical Stock Data using Machine Learning for Dummies}
+
+\title{Analyzing Historical Stock Data using Machine Learning for Dummies}
 %
 %\titlerunning{Abbreviated paper title}
 % If the paper title is too long for the running head, you can set
@@ -49,11 +44,10 @@
 \maketitle              % typeset the header of the contribution
 %
 \begin{abstract}
-The abstract should briefly summarize the contents of the paper in
-150--250 words. The abstract should briefly summarize the contents of the paper in
-150--250 words. The abstract should briefly summarize the contents of the paper in
-150--250 words. The abstract should briefly summarize the contents of the paper in
-150--250 words.
+This project develops a data-driven framework for analyzing historical stock
+information and is intended to help users make educational estimates of future equity value and dividend payments on a single-stock basis. Financial data is collected from Yahoo Finance, cleaned with Python and pandas, and organized into CSV datasets containing dividend history, financial statements, cash flow information, and key statistics. Discounted Cash Flow and Dividend Discount Model calculations are combined with linear regression and decision tree models to evaluate historical relationships and project a ten-year outlook. The models are assessed using mean squared error, model coefficients, and R-squared values. Preliminary testing across ten dividend-paying stocks found that the DDM linear regression provided the strongest historical fit, averaging an R-squared value of 0.983. The DCF model achieved an R-squared value of 0.725 with limited and variable quarterly observations. Results suggest that the DDM is useful for estimating dividend trends, while the DCF approach may require additional data and continued model refinement. Data availability, inconsistent table structures, and reporting differences among companies limit
+the generalizability of the results. The project is intended to make stock market
+analysis more approachable and does not provide personalized financial advice.
 
 \keywords{stock market \and machine learning \and data analysis \and predictive modeling}
 \end{abstract}
@@ -62,9 +56,9 @@ The abstract should briefly summarize the contents of the paper in
 %
 \section{Introduction}
 
-I intend to analyze historical stock market data to support more informed investment decisions within personal investment accounts. To accomplish this, I plan to collect historical financial data from Yahoo Finance using a web scraping tool. The extracted data will be stored in a file and subsequently used for analysis to identify trends, evaluate historical performance, and support data-driven investment strategies.\cite{YahooFinance}
+I intend to analyze historical stock market data to support more informed investment decisions within personal investment accounts. To accomplish this, I plan to collect historical financial data from Yahoo Finance using a web scraping tool. The extracted data is be stored in a file and subsequently used for analysis to identify trends, evaluate historical performance, and support data-driven investment strategies.\cite{YahooFinance}
 
-The stock market is a very complex system. There is a lot of business terminology and acumen that makes it difficult for the average person to make sound financial decisions that effectively invest in their future. Therefore, my goal is to provide create a project that makes it more approachable. Possible ideas are giving each stock a score or returning top X stocks based on the strategy the individual wants use (dividend investment, stock growth, tax-loss harvesting, etc.). These results will help the user to make a clear decision on what to invest in for their personal accounts on apps like Robinhood, Fidelity, Webull, etc. Side goal, this may also provide a free and open-source platform for stock market discovery or learning, no need to pay for tokens or
+The stock market is a very complex system. There is a lot of business terminology and acumen that make it difficult for the average person to make sound financial decisions that effectively invest in their future. Therefore, my goal is to create a project that makes it more approachable. Possible ideas are giving each stock a score or returning top X stocks based on the strategy the individual wants to use (dividend investment, stock growth, tax-loss harvesting, etc.). These results are intended to help the user to make a clear decision on what to invest in for their personal accounts on apps like Robinhood, Fidelity, Webull, etc. As a secondary goal, this project may also provide a free and open-source platform for stock market discovery or learning, no need to pay for tokens or
 other AI agents.
 
 \section{Project Methodology}
@@ -72,8 +66,8 @@ other AI agents.
 Process:
 \begin{enumerate}
 
-\item Web scraper extracts data from historical data from YahooFinance, including historical prices, dividend payouts, stock splits, quarterly income statements, quarterly balance sheets, cash flow, and quarterly statistics such as market cap, p/e ratios, etc. This data is stored in a csv file for analysis.
-\item Analyze stock data in csv format. Gather key statistics that appear viable and trend historical data to identify growth potential. Possible ranking/scoring system for each data point.
+\item Web scraper extracts data from historical data from YahooFinance, including historical prices, dividend payouts, stock splits, quarterly income statements, quarterly balance sheets, cash flow, and quarterly statistics such as market cap, p/e ratios, etc. This data is stored in a CSV file for analysis.
+\item Analyze stock data in CSV format. Gather key statistics that appear viable and trend historical data to identify growth potential. Possible ranking/scoring system for each data point.
 \item Evaluate stock data based on user strategy. Predict viable outcomes of future stock performance against historical data and key statistics. Rank/score viable stocks for investment opportunity.
 \item Process results in a digestible fashion in order for the user to make clear decisions.
 
@@ -81,19 +75,19 @@ Process:
 
 \section{Approach and Scope}
 
-Using Jupyter Notebook and Python, I will create a web scraper to extract historical stock data from YahooFinance. The data will be stored in a csv file, and then analyzed using some sort of machine learning algorithm, further data investigation needed, to identify trends and patterns that can help predict future stock performance. The scope of this project is limited to analyzing historical stock data and providing insights for personal investment decisions. The project will focus on providing a user-friendly output for individuals to access and interpret the data, with the goal of making stock market analysis more approachable for those without extensive financial knowledge. Minimum viable product will be an output score of single stock analysis. Future work may include analysis of all stocks in the S\&P 500 or other indexes to produce a list of top X stocks based on user strategy. Predictions may vary in accuracy and should not be taken as financial advice and should be used for educational purposes only. The project will not provide any financial advice or recommendations, and users should always consult with a financial advisor before making any investment decisions.
+Using Jupyter Notebook and Python, I have created a web scraper to extract historical stock data from YahooFinance. The data is be stored in a CSV file, and then analyzed using a linear regression and decision tree machine learning algorithms to identify trends and patterns that can help predict future stock performance. The scope of this project is limited to analyzing historical stock data and providing insights for personal investment decisions. The project focuses on providing a user-friendly output for individuals to access and interpret the data, with the goal of making stock market analysis more approachable for those without extensive financial knowledge. The minimum viable product is an output score of single-stock analysis. Future work may include an analysis of all stocks in the S\&P 500 or other indexes to produce a list of top X stocks based on user strategy. Predictions may vary in accuracy and should not be taken as financial advice. This project should be used for educational purposes only. The project does not provide any financial advice or recommendations, and users should always consult with a financial advisor before making any investment decisions.
 
 \section{Data Collection}
 
-The data is sourced from YahooFinance\cite{YahooFinance} using the requests and lxml library in Python to send a GET request, extract the DOM and parse the XML, using XPath, to scrape the data from their HTML elements. The base URL and headers are generated by a custom function to get to the main page of YahooFinance, and then scrape functions for each file are used to create an HTTP GET request for the specific page containing the data, store the response in a string variable, scrape XML using XPath method to find the \textless~div~\textgreater or \textless~table~\textgreater tag that the data is in, parse the element's child tags, and store data in a DataFrame. Then, the data is appropriately cleaned and stored in csv files.
+The data is sourced from YahooFinance\cite{YahooFinance} using the requests and lxml libraries in Python to send a GET request, extract the DOM and parse the XML, using XPath, to scrape the data from their HTML elements. The base URL and headers are generated by a custom function to get to the main page of YahooFinance, and then scrape functions for each file are used to create an HTTP GET request for the specific page containing the data, store the response in a string variable, scrape XML using XPath methods to find the \textless{}div\textgreater~or \textless{}table\textgreater~tag that the data is in, parse the element's child tags, and store data in a DataFrame. Then, the data is appropriately cleaned and stored in CSV files.
 
 For the historical dividend data, the data is scraped from the historical data tab, filtered by dividend only and date range set to max. For the unpaid version of YahooFinance, this date range is limited to 20 years of historical data. This data only has two attributes, the date and dividend amount that was paid on that date. The number of records varies by stock, as some stocks may pay dividends monthly, quarterly, or annually, or IPO'd less than 20 years ago.
 
-For the key statistics data, the data is scraped from the statistics tab, which has quarterly summaries dating back five quarters and the current summary as dates. The number of records is nine. The program transposes the data to have the attributes as columns and the dates as rows. The values in each row, that are not dates, are converted from a string to a float, and the dates are converted to ad datetime object to allow for proper analysis.
+For the key statistics data, the data is scraped from the statistics tab, which has quarterly summaries dating back five quarters and the current summary as dates. The number of records is nine. The program transposes the data to have the attributes as columns and the dates as rows. The values in each row, that are not dates, are converted from a string to a float, and the dates are converted to datetime object to allow for proper analysis.
 
-For the income statement and cash flow data, the data is scraped from the financials tab and their respective tables. The data only includes quarterly summaries dating back four quarters and the current summary. The number of records for the income statement is 32 and the cash flow is 10.
+For the income statement and cash flow data, the data is scraped from the financials tab and their respective tables. The data includes quarterly summaries for the previous four quarters and the current summary. The number of records for the income statement is 32 and the cash flow is 10.
 
-The goal of collecting data in this format, is to provide a comprehensive view of a stock's financial performance over time without having to manually collect and organize the data. YahooFinance keeps up-to-date, live data from their servicer. Not all attributes will be used the machine learning algorithm, but the user may be interested in the available information. There are several limitations in the data, mainly, the data is limited to what the unpaid version of YahooFinance provides, which is limited to 20 years of historical data for dividends, five quarters of key statistics, and four quarters of income statement and cash flow data. Additionally, the data may not be complete or accurate, as it is sourced from a third-party website and may be subject to changes or omissions. Noted on the financials tab, YahooFinance is ``moving the Financials tab to a new, more detailed dataset from Morningstar\ldots''\cite{YahooFinanceHelp} on November 9\textsuperscript{th}, 2026.
+The goal of collecting data in this format is to provide a comprehensive view of a stock's financial performance over time without having to manually collect and organize the data. YahooFinance provides continously updated financial data through their servicer. Not all attributes are used in the machine learning algorithm, but the user may be interested in the available information. There are several limitations in the data. Mainly, the data is limited to what the unpaid version of YahooFinance provides, which is limited to 20 years of historical data for dividends, five quarters of key statistics, and four quarters of income statement and cash flow data. Additionally, the data may not be complete or accurate, as it is sourced from a third-party website and may be subject to changes or omissions. As noted on the financials tab, YahooFinance is ``moving the Financials tab to a new, more detailed dataset from Morningstar\ldots''\cite{YahooFinanceHelp} on November 9\textsuperscript{th}, 2026.
 
 \section{Data Cleaning}
 
@@ -101,7 +95,7 @@ The data curation process begins by extracting financial data from YahooFinance 
 
 Missing data values are handled during the data cleaning process to ensure that all dataframes contain consistent and usable values for analysis. When financial data is extracted from Yahoo Finance, missing values are typically represented by a double dash \texttt{(--)}. Since this placeholder is stored as a string, it can cause issues when performing numerical calculations or analysis on columns containing multiple data types. To address this, each cleaning function replaces instances of the double dash with an integer value of zero. This ensures that missing numerical values are represented consistently and that the columns can be converted into the appropriate data types for analysis. Additionally, any columns that contain no values are removed from the dataframe entirely, as they do not provide useful information for the analysis. These steps help maintain data consistency, reduce potential errors during processing, and ensure the resulting dataframes are suitable for further financial analysis.
 
-The total number of attributes and records will vary depending on the stock and how much data is available for it at run-time, but averaging around 34 attributes and 160 records. A Discounted Cash Flow (DCF) model will be used for analysis of the stock and a Discounted Dividend Model (DDM) will be used for predictive analysis of future dividend payouts. These models use net income common stockholders, total assets, total liabilities, operating cash flow, capital expenditures, issuance of debt, repayment of debt, and dividend to calculate the equity value of a company's stock price. The attributes used for these models are in the dividend, income statement, cash flow, and balance sheet tables, and are listed below in the definitions table. Unused attributes may be useful in the future.
+The total number of attributes and records will vary depending on the stock and how much data is available for it at runtime, but averaging approximately 34 attributes and 160 records. A Discounted Cash Flow (DCF) model is used for analysis of the stock and a Discounted Dividend Model (DDM) is used for predictive analysis of future dividend payouts. These models use net income common stockholders, total assets, total liabilities, operating cash flow, capital expenditures, issuance of debt, repayment of debt, and dividend to calculate the equity value of a company's stock price. The attributes used for these models are in the dividend, income statement, cash flow, and balance sheet tables, and are listed below in the definitions table. Unused attributes may be useful in the future.
 
 \begin{table}[ht]
 \centering
@@ -137,7 +131,7 @@ Exploratory Data Analysis (EDA) is the process of examining and analyzing datase
 
 In EDA, various techniques are employed to visualize and summarize the data, including descriptive statistics, data visualization, and correlation analysis. Descriptive statistics provide a summary of the data's central tendency, dispersion, and distribution, while data visualization techniques such as histograms, scatter plots, and box plots help reveal patterns and relationships that may not be immediately apparent from raw data. Correlation analysis is used to assess the strength and direction of relationships between variables, which can inform the selection of features for predictive modeling.
 
-For this project, multivariate analysis was used to evaluate the relationships between multiple financial attributes and their impact on the equity value of a stock. The cashflow and balance sheet datasets were transposed in order to analyze a chronological view of the data, allowing for a more comprehensive understanding of how these attributes change over time and a linear regression model was used to predict future values based on historical trends. See figure~\ref{fig:DDM_model} on page~\pageref{fig:DDM_model} for an example of the DDM model tested using data on Verzion (stock ticker: VZ). The R-squared value of the linear regression model is 0.98352, indicating a strong correlation between the independent variables and the dependent variable. This suggests that the model is effective in capturing the underlying relationships within the data and can provide valuable insights for predicting future stock performance.
+For this project, multivariate analysis was used to evaluate the relationships between multiple financial attributes and their impact on the equity value of a stock. The cashflow and balance sheet datasets were transposed in order to analyze a chronological view of the data, allowing for a more comprehensive understanding of how these attributes change over time and a linear regression model was used to predict future values based on historical trends. See Figure~\ref{fig:DDM_model} on page~\pageref{fig:DDM_model} for an example of the DDM model tested using data on Verizon (stock ticker: VZ). The R-squared value of the linear regression model is 0.98352, indicating a strong correlation between the independent variables and the dependent variable. This suggests that the model is effective in capturing the underlying relationships within the data and can provide valuable insights for predicting future stock performance.
 
 \begin{figure}
     \centering
@@ -180,7 +174,7 @@ I also conducted testing of the Discounted Cash Flow (DCF) and Dividend Discount
 
 \section{Modeling}
 
-For the ML pipeline, data is collected via the webscraper and stored in a csv file. The data is then cleaned and transformed into a usable format for analysis as described in the Data Cleaning section. As there is limited data, the entirety of the cleaned data is then used to train each model, which is evaluated using metrics such as mean squared error (MSE), predicted values, model coefficients, and R-squared scores. Equity values are predicted for a future 10 year outlook and graphed for visual acuity. It is deployed locally and each run is monitored using r-squared values and mean absolute value (MAE).
+For the ML pipeline, data is collected via the webscraper and stored in a CSV file. The data is then cleaned and transformed into a usable format for analysis as described in the Data Cleaning section. As there is limited data, the entirety of the cleaned data is then used to train each model, which is evaluated using metrics such as mean squared error (MSE), predicted values, model coefficients, and R-squared scores. Equity values are predicted for a future 10 year outlook and graphed for visual acuity. It is deployed locally and each run is monitored using r-squared values and mean absolute value (MAE).
 
 Using the Python libraries Pandas and Scikit-learn, a structured DataFrame is created for each valuation model. The DataFrame contains the relevant dates, calculated equity values, and the corresponding financial variables used in each model. For the Dividend Discount Model (DDM), the primary input variable is dividend payouts. For the Discounted Cash Flow (DCF) model, the input variables include capital expenditures (CapEx), operating income, and net borrowing.
 
@@ -188,7 +182,7 @@ For the DCF model, equity value is derived from projected future cash flows usin
 
 The resulting datasets are then passed into the respective machine learning models. A linear regression model is evaluated for both the DCF and DDM models, while a decision tree model is also tested for the DCF model. Each model is trained using the available dataset, with predictions generated using the full set of X values to evaluate the model's fitted performance across the historical data. Model performance is assessed using Mean Squared Error (MSE), R-squared values, and, where applicable, model coefficients to evaluate predictive accuracy and the relationship between the input variables and equity value.
 
- Preliminary testing indicates that the linear regression model for the DDM provides the strongest fit, achieving an average R-squared value of 0.983 across a sample of 10 dividend-paying stocks. See Figure below~\ref{fig:Dividends over Time test}. 
+ Preliminary testing indicates that the linear regression model for the DDM provides the strongest fit, achieving an average R-squared value of 0.983 across a sample of 10 dividend-paying stocks. See Figure~\ref{fig:Dividends over Time test} below. 
 
 \begin{figure}
     \centering
@@ -244,153 +238,21 @@ Overall, the statistical evidence indicates that the DDM model performed more co
 
 One significant limitation encountered during this analysis involved inconsistencies in the structure and availability of financial data retrieved through web scraping. Not all publicly available stock data tables follow a standardized format. Certain companies may not report specific financial metrics required for calculating equity value, while other companies may present the same information under different labels or in different table positions.
 
+Another limitation was the restricted availability of historical data for certain stocks due to the free version of the platform. The YahooFinance platform provides a limited range of historical data, which may not encompass the full financial history of a company. This limitation can hinder the ability to conduct comprehensive analyses and may affect the accuracy of predictive models.
+
 These inconsistencies created challenges when developing a generalized data extraction process capable of accommodating every potential stock. As a result, it was not possible to account for every variation in financial reporting through the existing code. This limitation highlights the importance of data standardization and validation when developing automated financial analysis models. Future improvements could include implementing more flexible data extraction methods, additional error-handling procedures, and standardized data preprocessing techniques to improve the system's compatibility with a broader range of publicly traded companies.
 
 \section{Conclusion}
 
-Reiterate goals/purpose of the project. Summarize results and findings.
-Discuss future work and possible improvements.
+The purpose of this project was to make historical stock analysis more accessible to individual investors by collecting financial data, applying valuation methods, and presenting understandable predictions. A Python-based pipeline was developed to scrape Yahoo Finance data, clean and transform financial records, calculate DCF and DDM equity values, and generate ten-year projections. The results showed that the DDM linear regression model provided the strongest initial fit, averaging an R-squared value of 0.983 across ten dividend-paying stocks. The DDM therefore appears useful for identifying historical dividend trends and producing preliminary dividend projections. The DCF model achieved an R-squared value of 0.725, but its evaluation was based on only four observations and showed substantially greater variability. The DCF and DDM results should therefore be considered educational estimates rather than reliable investment recommendations.
+
+Future work should improve data acquisition and model robustness. More flexible parsers, standardized field mappings, missing-value validation, and additional error handling would reduce inconsistencies caused by changes in YahooFinance tables and company-specific reporting formats. Expanding the dataset beyond single stocks and quarterly observations could strengthen DCF training and support evaluation across multiple market sectors. Cross-validation, larger training and testing sets, and comparison with additional forecasting methods would provide more reliable performance estimates. Future versions could also incorporate a strategy-based stock ranking system and confidence intervals for projections, while clearly distinguishing estimates from financial advice.
+
+Thank you to my brother, Jacob Sellinger, for guidance on the business and financial aspects of this project, and to Dr.\ Ajay Bandi for his support and feedback throughout the research process.
 
 \newpage
 \bibliographystyle{splncs04}
 \bibliography{mybibliography}
-
-% \subsection{Goals of this Research} 
-% Specify exactly your aims of this paper. Also, write a sentence how you will address for each individual goal.
-
-% \subsection{This is another subsection}
-% Write something related to your paper.
-
-% \section{Mobile Usability}
-
-
-% \begin{table}
-% \caption{Gas Prices}\label{gasprice}
-% \begin{tabular}{|l|r|}
-% \hline
-% Month &  Price \\
-% \hline
-% Jan &  \$2.12 \\
-% Feb &  0.12 \\
-% Mar &  1.12 \\
-% Apr &  2.12 \\
-% May &  3.12 \\
-% Jun &  1.12 \\
-
-% \hline
-% \end{tabular}
-% \end{table}
-
-
-
-% \begin{table}
-% \caption{Table captions should be placed above the
-% tables.}\label{tab1}
-% \begin{tabular}{|l|l|l|}
-% \hline
-% Heading level &  Example & Font size and style\\
-% \hline
-% Title (centered) &  {\Large\bfseries Lecture Notes} & 14 point, bold\\
-% 1st-level heading &  {\large\bfseries 1 Introduction} & 12 point, bold\\
-% 2nd-level heading & {\bfseries 2.1 Printing Area} & 10 point, bold\\
-% 3rd-level heading & {\bfseries Run-in Heading in Bold.} Text follows & 10 point, bold\\
-% 4th-level heading & {\itshape Lowest Level Heading.} Text follows & 10 point, italic\\
-% \hline
-% \end{tabular}
-% \end{table}
-
-
-% The gasoline prices are summarized in Table \ref{gasprice}
-
-
-
-% \noindent Displayed equations are centered and set on a separate
-% line.
-% \begin{equation}
-% x + y = z
-% \end{equation}
-% Please try to avoid rasterized images for line-art diagrams and
-% schemas. Whenever possible, use vector graphics instead (see
-% Fig.~\ref{fig1}).
-
-% \begin{figure}
-% \includegraphics[width=\textwidth]{fig1.eps}
-% \caption{A figure caption is always placed below the illustration.
-% Please note that short captions are centered, while long ones are
-% justified by the macro package automatically.} 
-% \label{fig1}
-% \end{figure}
-
-% The detailed steps of the MEC is shown in Figure \ref{mecFig}.
-
-% \begin{figure}
-% \includegraphics[width=\textwidth]{mecomputing.png}
-% \caption{This is the MEC} 
-% \label{mecFig}
-% \end{figure}
-
-% %\begin{theorem}
-% %This is a sample theorem. The run-in heading is set in bold, while
-% %the following text appears in italics. Definitions, lemmas,
-% %propositions, and corollaries are styled the same way.
-% %\end{theorem}
-% %
-% % the environments 'definition', 'lemma', 'proposition', 'corollary',
-% % 'remark', and 'example' are defined in the LLNCS documentclass as well.
-% %
-% \begin{proof}
-% Proofs, examples, and remarks have the initial word in italics,
-% while the following text appears in normal font.
-% \end{proof}
-
-
-% The following are the items in my lunch menu.
-% \begin{itemize}
-%     \item Fish
-%     \begin{itemize}
-%         \item sauce
-%         \item fires
-%     \end{itemize}
-%     \item Chicken
-%     \item Yogurt
-%     \item ice cream
-% \end{itemize}
-
-% The following are the steps to cook this recipe. 
-
-
-
-% \begin{enumerate}
-% \item Clean vessels
-% \item Cook
-% \begin{enumerate}
-%     \item On the stove
-%     \item Place the pan
-%     \item Crack the egg
-% \end{enumerate}
-% \item Eat
-% \end{enumerate}
-
-
-
-% For citations of references, we prefer the use of square brackets
-% and consecutive numbers. \cite{bariah2020prospective}, \cite{kato2020ten}.
-
-% Now I am citing this article. \cite{hoehle2015mobile}
-
-% citing now \cite{8766917}, \cite{10.5555/2667432.2667458}
-
-% Now, I am using my sixth \cite{mao2017survey} citation.
-
-% \cite{910896}
-
-% \cite{*}
-
-%
-% ---- Bibliography ----
-%
-% BibTeX users should specify bibliography style 'splncs04'.
-% References will then be sorted and formatted in the correct style.
 
 \end{document}
 
